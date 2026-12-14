@@ -1,0 +1,21 @@
+# Secrets & Virtual Environment
+.env
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime Artifacts (keep directory structure)
+uploads/*
+!uploads/.gitkeep
+processed/*
+!processed/.gitkeep
+reports/*
+!reports/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Local test captures (reproducible via scripts/generate_demo_pcap.py)
+*.pcap
+*.pcapng
+sample_pcaps/
